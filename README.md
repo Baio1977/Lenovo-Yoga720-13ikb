@@ -1,1 +1,59 @@
+[![Builds Artifact and Release]
+
+[![](https://img.shields.io/badge/EFI-Release-informational?style=flat&logo=apple&logoColor=white&color=9debeb)](https://github.com/Baio1977/EFI-Varie-Hackintosh)
+[![](https://img.shields.io/badge/Telegram-HackintoshLifeIT-informational?style=flat&logo=telegram&logoColor=white&color=5fb659)](https://t.me/HackintoshLife_it)
+
 # Lenovo-Yoga720-13ikb
+
+![Yoga720](./Screenshot/1.jpg)
+
+![Yoga720](./Screenshot/2.jpg)
+
+## Specification:
+
+- CPU: Intel® Core™ i7-8550U (Kaby Lake-r)
+- Memory: 2x16GB DDR4-2400
+- Harddrive: 1TB PCIe-NVMe M.2 SSD
+- GPU: Intel UHD 620
+- WLAN: Intel dual-band 8265 Wireless 802.11ac (2 x 2) & Bluetooth 4.1
+- Audio: Realtek HDA ALC700
+- Thunderbolt 3 Alpine Ridge
+- SD Card Reader
+- Headphone / mic combo 
+
+## BIOS V 0070 (12/19/2022) Settings:
+
+The bios must be properly configured prior to installing macOS.
+In Security menu, set the following settings:
+
+-  `Security > Security Chip`: must be **Disabled**
+-  `Memory Protection > Execution Prevention`: must be **Enabled**
+-  `Virtualization > Intel Virtualization Technology`: must be **Enabled**
+-  `Virtualization > Intel VT-d Feature`: must be **Enabled**
+-  `Anti-Theft > Computrace -> Current Setting`: must be **Disabled**
+-  `Secure Boot > Secure Boot`: must be **Disabled**
+-  `Intel SGX -> Intel SGX Control`: must be **Disabled**
+    
+## Working:
+
+- Audio (Fix ALL Sound - New Layout 22 for ALC700)
+- GPU acceleration
+- Intel Wireless / Bluetooth
+- Native CPU power management
+- SD card reader
+- HDMI video and sound 
+- Thunderbolt JHL6340 Alpine Ridge Work whit HotPlug 
+   
+## Not Work:
+
+## SSDT Full Hack
+
+![Yoga720](./Screenshot/3.png)
+![Yoga720](./Screenshot/4.png)
+
+## Credits
+
+- [Apple](https://apple.com) for macOS.
+- [Acidanthera](https://github.com/acidanthera) for OpenCore and all the lovely hackintosh work.
+- [Dortania](https://dortania.github.io/OpenCore-Install-Guide/config-laptop.plist/icelake.html) For great and detailed guides.
+- [Hackintoshlifeit](https://github.com/Hackintoshlifeit) Support group for installation and post installation.
