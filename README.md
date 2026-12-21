@@ -1,4 +1,4 @@
-[![Builds Artifact and Release]
+[![Build OpenCore EFI & Release](https://github.com/Baio1977/Lenovo-Yoga720-13ikb/actions/workflows/main.yml/badge.svg)](https://github.com/Baio1977/Lenovo-Yoga720-13ikb/actions/workflows/main.yml)
 
 [![](https://img.shields.io/badge/EFI-Release-informational?style=flat&logo=apple&logoColor=white&color=9debeb)](https://github.com/Baio1977/EFI-Varie-Hackintosh)
 [![](https://img.shields.io/badge/Telegram-HackintoshLifeIT-informational?style=flat&logo=telegram&logoColor=white&color=5fb659)](https://t.me/HackintoshLife_it)
