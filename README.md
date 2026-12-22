@@ -51,6 +51,12 @@ In Security menu, set the following settings:
 ![Yoga720](./Screenshot/3.png)
 ![Yoga720](./Screenshot/4.png)
 
+## ReYogaSMC Panel
+
+![Yoga720](./Screenshot/5.png)
+![Yoga720](./Screenshot/6.png)
+![Yoga720](./Screenshot/7.png)
+
 ## Credits
 
 - [Apple](https://apple.com) for macOS.
