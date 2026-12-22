@@ -56,7 +56,7 @@ In Security menu, set the following settings:
 
 ## Credits
 
-- [@robi62](https://github.com/robi62) for having made his Laptop Yoga available for all relevant developments
+- [robi62](https://github.com/robi62) for having made his Laptop Yoga available for all relevant developments
 - [Apple](https://apple.com) for macOS.
 - [Acidanthera](https://github.com/acidanthera) for OpenCore and all the lovely hackintosh work.
 - [Dortania](https://dortania.github.io/OpenCore-Install-Guide/config-laptop.plist/icelake.html) For great and detailed guides.
