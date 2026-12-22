@@ -13,7 +13,7 @@
 
 - CPU: Intel® Core™ i7-8550U (Kaby Lake-r)
 - Memory: 16GB DDR4-2400
-- Harddrive: 1TB PCIe-NVMe M.2 SSD
+- Harddrive: 500GB PCIe-NVMe M.2 SSD
 - GPU: Intel UHD 620
 - WLAN: Intel dual-band 8265 Wireless 802.11ac (2 x 2) & Bluetooth 4.1
 - Audio: Realtek HDA ALC236
