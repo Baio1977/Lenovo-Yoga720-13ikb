@@ -57,6 +57,7 @@ In Security menu, set the following settings:
 ## Credits
 
 - [robi62](https://github.com/robi62) for having made his Laptop Yoga available for all relevant developments
+- [GenI2C](https://github.com/Baio1977/GenI2C) using the app was crucial for enabling the trackpad and touchpad.
 - [Apple](https://apple.com) for macOS.
 - [Acidanthera](https://github.com/acidanthera) for OpenCore and all the lovely hackintosh work.
 - [Dortania](https://dortania.github.io/OpenCore-Install-Guide/config-laptop.plist/icelake.html) For great and detailed guides.
