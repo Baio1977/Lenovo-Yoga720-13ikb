@@ -50,9 +50,9 @@ In Security menu, set the following settings:
 
 ## ReYogaSMC Panel
 
-![Yoga720](./Screenshot/5.png)
-![Yoga720](./Screenshot/6.png)
-![Yoga720](./Screenshot/7.png)
+![Yoga720](./Screenshot/5.jpg)
+![Yoga720](./Screenshot/6.jpg)
+![Yoga720](./Screenshot/7.jpg)
 
 ## Credits
 
