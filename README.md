@@ -36,7 +36,7 @@ In Security menu, set the following settings:
     
 ## Working:
 
-- Audio (Fix ALL Sound - New Layout 22 for ALC700)
+- Audio (ALC236)
 - GPU acceleration
 - Intel Wireless / Bluetooth
 - Native CPU power management
